@@ -1,0 +1,94 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<save>
+    <version major="4" minor="8" revision="0" build="700"/>
+    <region id="ModuleSettings">
+        <node id="root">
+            <children>
+                <node id="Mods">
+                    <children>
+                        <node id="ModuleShortDesc">
+                            <attribute id="Folder" type="LSString" value="GustavX"/>
+                            <attribute id="MD5" type="LSString" value="ef3fcba3f3684b3088ad1f9874d4957c"/>
+                            <attribute id="Name" type="LSString" value="GustavX"/>
+                            <attribute id="PublishHandle" type="uint64" value="0"/>
+                            <attribute id="UUID" type="guid" value="cb555efe-2d9e-131f-8195-a89329d218ea"/>
+                            <attribute id="Version64" type="int64" value="145241946983300916"/>
+                        </node>
+                        <node id="ModuleShortDesc">
+                            <attribute id="Folder" type="LSString" value="ImpUI_26922ba9-6018-5252-075d-7ff2ba6ed879"/>
+                            <attribute id="MD5" type="LSString" value="37b96058984e75d6245aa0182223c669"/>
+                            <attribute id="Name" type="LSString" value="ImpUI (ImprovedUI)"/>
+                            <attribute id="PublishHandle" type="uint64" value="4138213"/>
+                            <attribute id="UUID" type="guid" value="26922ba9-6018-5252-075d-7ff2ba6ed879"/>
+                            <attribute id="Version64" type="int64" value="72198331526283346"/>
+                        </node>
+                        <node id="ModuleShortDesc">
+                            <attribute id="Folder" type="LSString" value="Trips_Shader"/>
+                            <attribute id="MD5" type="LSString" value=""/>
+                            <attribute id="Name" type="LSString" value="Trips_Shader"/>
+                            <attribute id="PublishHandle" type="uint64" value="0"/>
+                            <attribute id="UUID" type="guid" value="636d2850-f9fe-4c07-9ea7-d4a2ed871c0a"/>
+                            <attribute id="Version64" type="int64" value="72198331526283264"/>
+                        </node>
+                        <node id="ModuleShortDesc">
+                            <attribute id="Folder" type="LSString" value="xx_HEL_Head"/>
+                            <attribute id="MD5" type="LSString" value="d41d8cd98f00b204e9800998ecf8427e"/>
+                            <attribute id="Name" type="LSString" value="xx Head HEL"/>
+                            <attribute id="PublishHandle" type="uint64" value="0"/>
+                            <attribute id="UUID" type="guid" value="8377a991-ae75-4286-8841-a9be74aada4d"/>
+                            <attribute id="Version64" type="int64" value="36028797018963968"/>
+                        </node>
+                        <node id="ModuleShortDesc">
+                            <attribute id="Folder" type="LSString" value="DFHairPack"/>
+                            <attribute id="MD5" type="LSString" value="d41d8cd98f00b204e9800998ecf8427e"/>
+                            <attribute id="Name" type="LSString" value="Tav&apos;s Hair Salon - Tav&apos;s Hairpack"/>
+                            <attribute id="PublishHandle" type="uint64" value="0"/>
+                            <attribute id="UUID" type="guid" value="da0b99ca-4406-49c1-bef9-3a08621280a2"/>
+                            <attribute id="Version64" type="int64" value="72057594037927936"/>
+                        </node>
+                        <node id="ModuleShortDesc">
+                            <attribute id="Folder" type="LSString" value="HairMixer"/>
+                            <attribute id="MD5" type="LSString" value="b6dd3473c043dd2c360b18723297b334"/>
+                            <attribute id="Name" type="LSString" value="HairMixer by Ren"/>
+                            <attribute id="PublishHandle" type="uint64" value="0"/>
+                            <attribute id="UUID" type="guid" value="0b2f6b4e-8291-4940-8e4b-5ad3a9bfe858"/>
+                            <attribute id="Version64" type="int64" value="36028797018963968"/>
+                        </node>
+                        <node id="ModuleShortDesc">
+                            <attribute id="Folder" type="LSString" value="ASTRLhaircolors"/>
+                            <attribute id="MD5" type="LSString" value="38370c1c5572a0d02bfe2abb7e635c50"/>
+                            <attribute id="Name" type="LSString" value="ASTRL Hair Color Supplement"/>
+                            <attribute id="PublishHandle" type="uint64" value="0"/>
+                            <attribute id="UUID" type="guid" value="525600ac-ca07-4745-a5bc-0a620975e2f3"/>
+                            <attribute id="Version64" type="int64" value="108086391056891904"/>
+                        </node>
+                        <node id="ModuleShortDesc">
+                            <attribute id="Folder" type="LSString" value="Trips_Lip_Piercing"/>
+                            <attribute id="MD5" type="LSString" value="d41d8cd98f00b204e9800998ecf8427e"/>
+                            <attribute id="Name" type="LSString" value="Trips&apos; Accessories"/>
+                            <attribute id="PublishHandle" type="uint64" value="0"/>
+                            <attribute id="UUID" type="guid" value="0ab9e889-3e9a-4f71-be60-ce33aedbeae7"/>
+                            <attribute id="Version64" type="int64" value="72057594037927936"/>
+                        </node>
+                        <node id="ModuleShortDesc">
+                            <attribute id="Folder" type="LSString" value="CustomDresses"/>
+                            <attribute id="MD5" type="LSString" value="667475ecbb09073cc81966d47b9ec63b"/>
+                            <attribute id="Name" type="LSString" value="CustomDresses"/>
+                            <attribute id="PublishHandle" type="uint64" value="0"/>
+                            <attribute id="UUID" type="guid" value="9d55e7b0-ad17-4163-b97f-8414a0d8aeac"/>
+                            <attribute id="Version64" type="int64" value="1"/>
+                        </node>
+                        <node id="ModuleShortDesc">
+                            <attribute id="Folder" type="LSString" value="unique_tav"/>
+                            <attribute id="MD5" type="LSString" value="a84f0946f42686636b5d88a489b0332f"/>
+                            <attribute id="Name" type="LSString" value="unique_tav"/>
+                            <attribute id="PublishHandle" type="uint64" value="0"/>
+                            <attribute id="UUID" type="guid" value="4cb0fd40-7212-4fe9-8733-9a8dbc6637ae"/>
+                            <attribute id="Version64" type="int64" value="0"/>
+                        </node>
+                    </children>
+                </node>
+            </children>
+        </node>
+    </region>
+</save>
